@@ -1,10 +1,235 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Github Tutorial</title>
+    <title>Loam — Clothes for slow mornings</title>
+    <meta name="description" content="Loam makes heavy cottons, brushed wool and waxed canvas, cut roomy and mended free for life.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23b5562f'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Georgia,serif' font-size='20' fill='%23f4efe6'%3EL%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&display=swap">
+    <link rel="stylesheet" href="css/styles.css">
 </head>
-<body>
-    <h1>Hello World!</h1>
+<body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="announce">Free shipping over $150 &nbsp;·&nbsp; Free repairs for life</div>
+
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+            </button>
+
+            <a class="logo" href="#top">Loam<span>.</span></a>
+
+            <nav id="site-nav" class="site-nav" aria-label="Primary">
+                <a href="#shop" data-action="set-filter" data-filter="new">New in</a>
+                <a href="#shop" data-action="set-filter" data-filter="tops">Tops</a>
+                <a href="#shop" data-action="set-filter" data-filter="bottoms">Bottoms</a>
+                <a href="#shop" data-action="set-filter" data-filter="outerwear">Outerwear</a>
+                <a href="#shop" data-action="set-filter" data-filter="dresses">Dresses</a>
+                <a href="#shop" data-action="set-filter" data-filter="accessories">Accessories</a>
+                <a href="#story" data-action="close-nav">About</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="icon-btn" type="button" data-action="search" aria-label="Search products">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+                </button>
+                <button class="cart-btn" type="button" data-action="open-cart" aria-label="Open bag, 0 items">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+                    <span class="cart-label">Bag</span>
+                    <span class="cart-count" id="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+        <!-- Hero -->
+        <section class="hero">
+            <div class="wrap hero-inner">
+                <div class="hero-copy">
+                    <h1>Clothes for <em>slow mornings.</em></h1>
+                    <p class="lede">Heavy cottons, brushed wool and waxed canvas. Cut roomy, made to be worn in for years, and mended free when they wear through.</p>
+                    <div class="hero-cta">
+                        <a class="btn btn-primary" href="#shop">
+                            Shop the collection
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                        </a>
+                        <a class="btn btn-ghost" href="#story">Our approach</a>
+                    </div>
+                </div>
+
+                <div class="hero-art" aria-hidden="true">
+                    <div class="hero-tile t1" data-garment="jacket" data-color="#b48b58">
+                        <span class="hero-tag">AW26 &mdash; No. 07 Wool Chore Coat</span>
+                    </div>
+                    <div class="hero-tile t2" data-garment="knit" data-color="#ece2cc"></div>
+                    <div class="hero-tile t3" data-garment="cap" data-color="#2b2926"></div>
+                    <div class="hero-sticker"><span>Made to<br>be <em>mended</em></span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ticker -->
+        <div class="ticker" aria-hidden="true">
+            <div class="ticker-track">
+                <span>Organic cotton</span><span>Traceable wool</span><span>European linen</span><span>Repairs for life</span><span>30-day returns</span><span>Plastic-free shipping</span>
+                <span>Organic cotton</span><span>Traceable wool</span><span>European linen</span><span>Repairs for life</span><span>30-day returns</span><span>Plastic-free shipping</span>
+            </div>
+        </div>
+
+        <!-- Categories -->
+        <section class="section wrap" aria-labelledby="cat-title">
+            <div class="section-head">
+                <h2 id="cat-title">Shop by category</h2>
+            </div>
+            <div class="cat-grid" id="cat-grid"></div>
+        </section>
+
+        <!-- Shop -->
+        <section id="shop" class="shop wrap" aria-labelledby="shop-title">
+            <div class="section-head">
+                <div>
+                    <p class="eyebrow">The collection</p>
+                    <h2 id="shop-title">Everything we make</h2>
+                </div>
+                <p class="result-count" id="result-count" aria-live="polite"></p>
+            </div>
+
+            <div class="toolbar">
+                <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+                <div class="toolbar-right">
+                    <label class="search-field">
+                        <span class="visually-hidden">Search products</span>
+                        <input type="search" id="search" placeholder="Search" autocomplete="off">
+                    </label>
+                    <label class="sort">
+                        <span class="visually-hidden">Sort by</span>
+                        <select id="sort">
+                            <option value="featured">Featured</option>
+                            <option value="new">Newest</option>
+                            <option value="price-asc">Price: low to high</option>
+                            <option value="price-desc">Price: high to low</option>
+                        </select>
+                    </label>
+                </div>
+            </div>
+
+            <div class="grid" id="grid"></div>
+        </section>
+
+        <!-- Story -->
+        <section id="story" class="story">
+            <div class="wrap story-inner">
+                <div class="story-copy">
+                    <p class="eyebrow">Our approach</p>
+                    <h2>Made to be worn in, <em>not worn out.</em></h2>
+                    <p>We make a small range of clothes and we keep making them. No seasonal churn, no throwaway fabrics. Each piece is cut from cloth that gets better with age, sewn to take a beating, and backed by a promise to fix it when it finally gives.</p>
+                </div>
+                <ol class="story-points">
+                    <li>
+                        <span class="num">01</span>
+                        <div><strong>Fewer, better fabrics</strong><span>Organic cotton, traceable wool and European linen, chosen to soften and patina instead of pilling and fading.</span></div>
+                    </li>
+                    <li>
+                        <span class="num">02</span>
+                        <div><strong>Cut to last</strong><span>Flat-felled seams, bar-tacked stress points and generous seam allowances so pieces can be let out or taken in.</span></div>
+                    </li>
+                    <li>
+                        <span class="num">03</span>
+                        <div><strong>Repairs for life</strong><span>Wear a hole through it? Send it back. We'll patch, darn or re-wax it for free, for as long as you own it.</span></div>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter wrap" aria-labelledby="news-title">
+            <h2 id="news-title">Letters from the studio</h2>
+            <p>New pieces, restocks and the occasional note on mending. Once a month, never more.</p>
+            <form id="newsletter-form" class="news-form" novalidate>
+                <label class="visually-hidden" for="news-email">Email address</label>
+                <input type="email" id="news-email" name="email" placeholder="you@example.com" autocomplete="email" required>
+                <button class="btn btn-primary" type="submit">Subscribe</button>
+            </form>
+            <p class="form-msg" id="news-msg" aria-live="polite"></p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a class="logo" href="#top">Loam<span>.</span></a>
+                    <p>Clothes for slow mornings. Designed in a small studio, made to be worn for a long time.</p>
+                </div>
+                <div>
+                    <h3>Shop</h3>
+                    <ul>
+                        <li><a href="#shop" data-action="set-filter" data-filter="new">New in</a></li>
+                        <li><a href="#shop" data-action="set-filter" data-filter="tops">Tops</a></li>
+                        <li><a href="#shop" data-action="set-filter" data-filter="bottoms">Bottoms</a></li>
+                        <li><a href="#shop" data-action="set-filter" data-filter="outerwear">Outerwear</a></li>
+                        <li><a href="#shop" data-action="set-filter" data-filter="accessories">Accessories</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Help</h3>
+                    <ul>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Size guide</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Studio</h3>
+                    <ul>
+                        <li><a href="#story">About</a></li>
+                        <li><a href="#story">Repairs</a></li>
+                        <li><a href="#">Journal</a></li>
+                        <li><a href="#">Stockists</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Loam Studio</p>
+                <p>A demo storefront. No real orders are taken.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Quick view -->
+    <dialog id="quick-view" class="modal" aria-labelledby="qv-title"></dialog>
+
+    <!-- Bag drawer -->
+    <dialog id="cart" class="drawer" aria-labelledby="cart-title">
+        <div class="drawer-head">
+            <h2 id="cart-title">Your bag <span id="cart-head-count"></span></h2>
+            <button class="icon-btn" type="button" data-action="close" aria-label="Close bag">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+            </button>
+        </div>
+        <div class="ship" id="ship">
+            <p id="ship-msg"></p>
+            <div class="bar"><span id="ship-bar"></span></div>
+        </div>
+        <ul class="cart-items" id="cart-items"></ul>
+        <div class="drawer-foot" id="drawer-foot">
+            <div class="subtotal"><span>Subtotal</span><strong id="cart-subtotal">$0</strong></div>
+            <p class="foot-note">Shipping and taxes calculated at checkout.</p>
+            <button class="btn btn-primary btn-block" type="button" data-action="checkout">Checkout</button>
+            <p class="checkout-msg" id="checkout-msg" aria-live="polite"></p>
+        </div>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="js/products.js"></script>
+    <script src="js/app.js"></script>
 </body>
 </html>
